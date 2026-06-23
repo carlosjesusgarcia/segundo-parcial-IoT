@@ -67,8 +67,8 @@ const char* ssid = "Wokwi-GUEST";
 const char* password = "";
 
 //Datos para acceder al bot de telegram
-const char* botToken = "8859849657:AAHuPc5hNJlakVwsh5GUJd6ip29DIuxepxo";
-const char* chatID = "6994029373";
+const char* botToken = "";
+const char* chatID = "";
 
 String mensaje;
 
